@@ -1,0 +1,3 @@
+flask
+deepgram-sdk==3.5.0
+gunicorn
